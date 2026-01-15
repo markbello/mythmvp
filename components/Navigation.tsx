@@ -103,10 +103,7 @@ const Navigation = () => {
             >
               Case Studies
             </Link>
-            <Link
-              href="/#contact"
-              onClick={(e) => handleNavClick(e, "contact")}
-            >
+            <Link href="/contact-us">
               <Button>Contact Us</Button>
             </Link>
           </div>
@@ -163,8 +160,8 @@ const Navigation = () => {
                   Case Studies
                 </Link>
                 <Link
-                  href="/#contact"
-                  onClick={(e) => handleNavClick(e, "contact")}
+                  href="/contact-us"
+                  onClick={() => handlePageNav("/contact-us")}
                 >
                   <Button className="w-full">Contact Us</Button>
                 </Link>
